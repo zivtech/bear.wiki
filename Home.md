@@ -2,7 +2,7 @@ Welcome to the Bear wiki!
 
 ##What is Bear?
 
-[Bear](https://www.drupal.org/project/bear) is an Starter Kit Installation Profile to be used as an alternative to Minimal or Standard when installing a Drupal 7 or Drupal 8 website.
+[Bear](https://www.drupal.org/project/bear) is an Installation Profile to be used as an alternative to Minimal or Standard when installing a Drupal 7 or Drupal 8 website. Learn more about the [Drupal CMS](https://www.drupal.org/).
 
 ##Getting Started with Bear
 

@@ -17,3 +17,7 @@ Please view the [README.txt](https://github.com/zivtech/bear/blob/7.x-1.x/README
 Please view our [Bear 8 documentation](http://bear.readthedocs.org/en/8.x/).
 
 For more information on Bear, please view the Drupal.org project page, https://www.drupal.org/project/bear.
+
+##Try Bear Starter Kit for Drupal 8
+
+[Try out a demonstration](http://simplytest.me/project/bear/8.x-1.x)

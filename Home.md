@@ -6,7 +6,7 @@ Welcome to the Bear wiki!
 
 ##Getting Started with Bear for Drupal 7
 
-Please view the [README.txt](https://github.com/zivtech/bear/blob/7.x-1.x/README.txt).
+Please view our [Bear 7 documentation](http://bear.readthedocs.org/en/7.x-1.x/).
 
 ##Try Bear Starter Kit for Drupal 7
 

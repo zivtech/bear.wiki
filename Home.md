@@ -26,4 +26,4 @@ For more information on Bear, please view the Drupal.org project page, https://w
 
 ##Pull Requests Welcome
 
-Would you like to see something in Bear that currently isn't, or have you found a patch that fixes something mission critical? Please fork Bear and create a [Pull Request](https://github.com/zivtech/bear/pulls).
+Would you like to see something in Bear that currently isn't, or have you found a patch that fixes something mission critical? Please fork Bear and create a [Pull Request](https://github.com/zivtech/bear/pulls) comparing the branch of Bear you are using and the feature branch you created on your fork.

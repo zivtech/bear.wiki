@@ -16,8 +16,14 @@ Please view our [Bear 7 documentation](http://bear.readthedocs.org/en/7.x-1.x/).
 
 Please view our [Bear 8 documentation](http://bear.readthedocs.org/en/8.x/).
 
-For more information on Bear, please view the Drupal.org project page, https://www.drupal.org/project/bear.
-
 ##Try Bear Starter Kit for Drupal 8
 
 [Try out a demonstration](http://simplytest.me/project/bear/8.x-1.x)
+
+##More Information
+
+For more information on Bear, please view the Drupal.org project page, https://www.drupal.org/project/bear.
+
+##Pull Requests Welcome
+
+Would you like to see something in Bear that currently isn't, or have you found a patch that fixes something mission critical? Please fork Bear and create a [Pull Request](https://github.com/zivtech/bear/pulls).
